@@ -72,23 +72,6 @@ export default function Sidebar({
           ))}
         </div>
       </div>
-
-      {/* ── New Game ────────────────────────── */}
-      <div>
-        <p className="section-label">New Game</p>
-        <div className="new-game-group">
-          {["easy", "medium", "hard"].map((d) => (
-            <button
-              key={d}
-              className={`new-game-btn ${difficulty === d ? "active" : ""}`}
-              onClick={() => onNewGame(d)}
-            >
-              {d}
-            </button>
-          ))}
-        </div>
-      </div>
-
     </div>
   );
 }
